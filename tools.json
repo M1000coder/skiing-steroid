@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Ski length guide",
+    "unit": "cm",
+    "fields": [
+      {
+        "label": "Height (cm)",
+        "default": 178.0
+      },
+      {
+        "label": "Style offset (cm)",
+        "default": -5.0
+      }
+    ],
+    "expr": "a+b"
+  },
+  {
+    "name": "DIN estimate",
+    "unit": "DIN",
+    "fields": [
+      {
+        "label": "Weight (kg)",
+        "default": 78.0
+      },
+      {
+        "label": "Skier type factor",
+        "default": 0.09
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Wax temperature margin",
+    "unit": "\u00b0C",
+    "fields": [
+      {
+        "label": "Snow temp (\u00b0C)",
+        "default": -6.0
+      },
+      {
+        "label": "Wax min (\u00b0C)",
+        "default": -10.0
+      }
+    ],
+    "expr": "a-b"
+  },
+  {
+    "name": "Lift pass value",
+    "unit": "\u20ac/day",
+    "fields": [
+      {
+        "label": "Pass (\u20ac)",
+        "default": 320.0
+      },
+      {
+        "label": "Days skied",
+        "default": 9.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Vertical per day",
+    "unit": "m",
+    "fields": [
+      {
+        "label": "Runs",
+        "default": 14.0
+      },
+      {
+        "label": "Drop/run (m)",
+        "default": 420.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Calories ski day",
+    "unit": "kcal",
+    "fields": [
+      {
+        "label": "Weight (kg)",
+        "default": 78.0
+      },
+      {
+        "label": "Hours",
+        "default": 5.0
+      },
+      {
+        "label": "kcal/kg/h",
+        "default": 7.0
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Boot fit shell gap",
+    "unit": "mm",
+    "fields": [
+      {
+        "label": "Foot (mm)",
+        "default": 272.0
+      },
+      {
+        "label": "Shell (mm)",
+        "default": 288.0
+      }
+    ],
+    "expr": "b-a"
+  },
+  {
+    "name": "Avalanche slope angle",
+    "unit": "degrees",
+    "fields": [
+      {
+        "label": "Rise (m)",
+        "default": 180.0
+      },
+      {
+        "label": "Run (m)",
+        "default": 260.0
+      }
+    ],
+    "expr": "atan(a/b)*180/pi"
+  },
+  {
+    "name": "Gear cost per day",
+    "unit": "\u20ac/day",
+    "fields": [
+      {
+        "label": "Gear (\u20ac)",
+        "default": 1400.0
+      },
+      {
+        "label": "Days total",
+        "default": 60.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Drive to resort",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Distance (km)",
+        "default": 120.0
+      },
+      {
+        "label": "Cost (\u20ac/km)",
+        "default": 0.16
+      }
+    ],
+    "expr": "a*b*2"
+  },
+  {
+    "name": "Snowfall fresh depth",
+    "unit": "cm",
+    "fields": [
+      {
+        "label": "Rate (cm/h)",
+        "default": 2.5
+      },
+      {
+        "label": "Hours",
+        "default": 8.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Layer warmth score",
+    "unit": "score",
+    "fields": [
+      {
+        "label": "Base",
+        "default": 3.0
+      },
+      {
+        "label": "Mid",
+        "default": 4.0
+      },
+      {
+        "label": "Shell",
+        "default": 2.0
+      }
+    ],
+    "expr": "a+b+c"
+  }
+]
